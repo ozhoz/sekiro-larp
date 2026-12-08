@@ -1,0 +1,6 @@
+{
+  "name": "Ashina Blade: Sekiro LARP",
+  "description": "A Sekiro-inspired posture, deflection, and live-action roleplay sword dueling game with solo shadow-duel combat and two-shinobi LARP referee mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
